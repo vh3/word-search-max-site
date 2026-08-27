@@ -20,6 +20,8 @@ After Pages is enabled from the `main` branch root:
 - Home: https://vh3.github.io/word-search-max-site/
 - Support: https://vh3.github.io/word-search-max-site/support.html
 - Privacy: https://vh3.github.io/word-search-max-site/privacy.html
+- App Review recording (not linked from the product pages):
+  https://vh3.github.io/word-search-max-site/review/
 
 These URLs are the App Store Connect Support URL and Privacy Policy URL
 sources. The private iOS source repository must not be used for those fields.
